@@ -1,10 +1,10 @@
-# Cliph for Mac
+# ClipBank for Mac
 
 **Everything you copy, one shortcut away.**
 
-Cliph is a free clipboard manager for Mac. Since 1984 your Mac has held one thing you copied. Cliph keeps all of it, and shapes each one for wherever you paste it. No account, no server.
+ClipBank is a free clipboard manager for Mac. Since 1984 your Mac has held one thing you copied. ClipBank keeps all of it, and shapes each one for wherever you paste it. No account, no server.
 
-### [Download Cliph for Mac](https://github.com/nicholasurban/cliph-releases/releases/latest/download/Cliph.dmg) · [See the full tour at nickurban.me/cliph](https://nickurban.me/cliph)
+### [Download ClipBank for Mac](https://github.com/nicholasurban/cliph-releases/releases/latest/download/ClipBank.dmg) · [See the full tour at nickurban.me/clipbank](https://nickurban.me/clipbank)
 
 Free · macOS 13 or later · Apple silicon and Intel · signed and notarized by Apple
 
@@ -12,15 +12,15 @@ Free · macOS 13 or later · Apple silicon and Intel · signed and notarized by 
 
 ## Get started
 
-1. **Download it.** Open `Cliph.dmg` and drag Cliph to Applications.
-2. **Copy like always.** Cliph quietly keeps each one.
+1. **Download it.** Open `ClipBank.dmg` and drag ClipBank to Applications.
+2. **Copy like always.** ClipBank quietly keeps each one.
 3. **Press ⌃ ⌥ Space.** Find it, shape it, paste it. Pick your own shortcut anytime in Settings.
 
-The first time you paste, macOS asks you to allow Cliph under **System Settings › Privacy & Security › Accessibility**. That lets Cliph paste straight into the app you're using. Without it, your clip is still copied and you press ⌘V yourself.
+The first time you paste, macOS asks you to allow ClipBank under **System Settings › Privacy & Security › Accessibility**. That lets ClipBank paste straight into the app you're using. Without it, your clip is still copied and you press ⌘V yourself.
 
 ## How it works
 
-Cliph lives in your menu bar and remembers everything you copy: text, links, images, screenshots and files. Press the shortcut to search your history, then paste.
+ClipBank lives in your menu bar and remembers everything you copy: text, links, images, screenshots and files. Press the shortcut to search your history, then paste.
 
 **Paste-ready. It knows where it's going.**
 
@@ -37,11 +37,11 @@ Cliph lives in your menu bar and remembers everything you copy: text, links, ima
 
 ## Private by design
 
-You copy passwords, contracts and health notes. So Cliph has no account, no analytics and no server of ours. Your clips stay on your devices.
+You copy passwords, contracts and health notes. So ClipBank has no account, no analytics and no server of ours. Your clips stay on your devices.
 
-Every connection Cliph makes:
+Every connection ClipBank makes:
 
-- **Update check.** Once a day Cliph reads [`appcast.xml`](https://nicholasurban.github.io/cliph-releases/appcast.xml) in this repository to see the latest version number. Nothing about your clips is sent. You can turn it off in Settings.
+- **Update check.** Once a day ClipBank reads [`appcast.xml`](https://nicholasurban.github.io/cliph-releases/appcast.xml) in this repository to see the latest version number. Nothing about your clips is sent. You can turn it off in Settings.
 - **Link previews (optional).** Loads a link you copied to show its title and image. Only that page is contacted.
 - **Sync (optional).** Through your own iCloud Drive, encrypted end to end before it leaves your Mac.
 
@@ -49,10 +49,10 @@ One switch, **Offline mode**, stops update checks and previews. Full policy: [ni
 
 ## Updates
 
-Cliph checks for new versions on its own and asks before installing. You can also choose **Check for Updates** in Settings. Every update is signed, and Cliph refuses any download whose signature doesn't match.
+ClipBank checks for new versions on its own and asks before installing. You can also choose **Check for Updates** in Settings. Every update is signed, and ClipBank refuses any download whose signature doesn't match.
 
 ## About this repository
 
-This repository hosts Cliph's signed, notarized release builds ([Releases](https://github.com/nicholasurban/cliph-releases/releases)) and the update feed. The source code is not published here.
+This repository hosts ClipBank's signed, notarized release builds ([Releases](https://github.com/nicholasurban/cliph-releases/releases)) and the update feed. The source code is not published here.
 
 Made by [Nick Urban](https://nickurban.me). Questions: hello [at] nickurban [dot] me.
