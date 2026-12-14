@@ -6,6 +6,14 @@
     <description>Cliph updates</description>
     <language>en</language>
     <item>
+      <title>Cliph 1.4.3</title>
+      <pubDate>Mon, 14 Dec 2026 03:49:35 GMT</pubDate>
+      <sparkle:version>7526</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/nicholasurban/cliph-releases/releases/download/v1.4.3/ClipBank-1.4.3.zip" length="8251617" type="application/octet-stream" sparkle:edSignature="hhOJscRqcGIL0Edos7XHjnRr5vtm1AGWc0969yPGcV8ntrmOEj2OijLYpI82SnH3HIKySeu+DiF2cbcp3J4lCA==" />
+    </item>
+    <item>
       <title>Cliph 1.4.0</title>
       <pubDate>Sun, 13 Dec 2026 04:19:33 GMT</pubDate>
       <sparkle:version>7423</sparkle:version>
